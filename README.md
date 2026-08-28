@@ -1,16 +1,28 @@
-## Hi there 👋
+# Álvaro Rodríguez
 
-<!--
-**AlvaRodriguezSaborit/AlvaRodriguezSaborit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero Informático y desarrollador Full Stack.
 
-Here are some ideas to get you started:
+Me gusta desarrollar aplicaciones web, APIs y soluciones de software, trabajando tanto en frontend como en backend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologías
+
+* **Frontend:** React, Next.js, Vue
+* **Backend:** Node.js, NestJS, Python, FastAPI, Java, Spring Boot
+* **Bases de datos:** PostgreSQL, MySQL, MongoDB
+* **Otros:** TypeScript, JavaScript, Git, Docker, Linux
+
+### Experiencia
+
+He trabajado profesionalmente en:
+
+* Desarrollo de APIs REST y procesamiento de datos
+* Aplicaciones web
+* Sistemas en tiempo real
+* Datos de sensores y geoespaciales
+* Soluciones con IA y automatización
+
+También desarrollo y mantengo proyectos propios, incluyendo aplicaciones en producción para negocios reales.
+
+#### Portfolio: [alvarodriguezsabor.it](https://www.alvarodriguezsabor.it)
+
+#### LinkedIn: [www.linkedin.com/in/álvaro-rodríguez-saborit](https://www.linkedin.com/in/álvaro-rodríguez-saborit)
