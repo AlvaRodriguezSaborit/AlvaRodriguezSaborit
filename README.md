@@ -25,4 +25,4 @@ También desarrollo y mantengo proyectos propios, incluyendo aplicaciones en pro
 
 #### Portfolio: [alvarodriguezsabor.it](https://www.alvarodriguezsabor.it)
 
-#### LinkedIn: [www.linkedin.com/in/álvaro-rodríguez-saborit](https://www.linkedin.com/in/álvaro-rodríguez-saborit)
+#### LinkedIn: [www.linkedin.com/in/alvaro-rodriguez-saborit](https://www.linkedin.com/in/alvaro-rodriguez-saborit)
